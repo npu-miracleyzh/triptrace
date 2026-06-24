@@ -1,0 +1,26 @@
+# Dependencies & build
+node_modules/
+dist/
+
+# Database
+*.db
+*.db-journal
+*.db-wal
+
+# Photos, thumbnails, uploads, documents (NEVER commit)
+**/photos/
+**/thumbnails/
+**/uploads/
+**/documents/
+**/data/
+
+# Temp files
+**/temp/
+*.tmp
+
+# Large binary files
+**/*.traineddata
+
+# OS
+.DS_Store
+Thumbs.db

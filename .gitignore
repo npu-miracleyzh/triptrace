@@ -1,6 +1,7 @@
 # Dependencies & build
 node_modules/
 dist/
+*.tsbuildinfo
 
 # Database
 *.db
@@ -24,3 +25,12 @@ dist/
 # OS
 .DS_Store
 Thumbs.db
+
+# Local settings and private media
+.claude/
+.env
+.env.*
+server/_diag_gps.cjs
+server/archives/
+server/videos/
+server/exports/
